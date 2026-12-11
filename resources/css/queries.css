@@ -1,0 +1,98 @@
+/* ==========================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================== */
+
+@media only screen and (max-width: 1200px) {
+    .hero-text-box {
+        width: 100%;
+        padding: 0 4%;
+    }
+    .row {
+        padding: 0 3%;
+    }
+}
+
+@media only screen and (max-width: 1023px) {
+    body {
+        font-size: 18px;
+    }
+    section {
+        padding: 60px 0;
+    }
+    .steps-box:first-child {
+        margin-top: 10px;
+    }
+    .steps-box:last-child {
+        margin-top: 20px;
+    }
+    .works-step {
+        margin-bottom: 30px;
+    }
+    .plan-box {
+        width: 100%;
+        margin-left: 0;
+    }
+    .plan-price {
+        font-size: 240%;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    body {
+        font-size: 16px;
+    }
+    section {
+        padding: 45px 0;
+    }
+    .col {
+        width: 100%;
+        margin: 0 0 4% 0;
+    }
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        position: absolute;
+        top: 90px;
+        right: 20px;
+        background-color: rgba(0, 0, 0, 0.9);
+        padding: 20px 30px;
+        border-radius: 6px;
+        z-index: 100;
+    }
+    .main-nav.active {
+        display: flex;
+    }
+    .mobile-nav-icon {
+        display: block;
+    }
+    h1 {
+        font-size: 180%;
+    }
+    h2 {
+        font-size: 150%;
+    }
+    .steps-box:first-child {
+        justify-content: center;
+        padding-right: 0;
+    }
+    .steps-box:last-child {
+        padding-left: 0;
+    }
+    .footer-nav,
+    .social-links {
+        float: none;
+        text-align: center;
+        margin-bottom: 12px;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    section {
+        padding: 30px 0;
+    }
+    .btn:link,
+    .btn:visited {
+        margin-bottom: 10px;
+    }
+}
